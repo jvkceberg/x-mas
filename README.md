@@ -1,4 +1,4 @@
-# :christmas_tree: eXcellent Monotonic Alignment Search
+# X-MAS: :christmas_tree: eXcellent Monotonic Alignment Search
 
 > Much of this project was delegated to Claude, so it was not written up as a paper.
 
