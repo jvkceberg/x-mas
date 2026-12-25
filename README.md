@@ -1,6 +1,6 @@
 # X-MAS: :christmas_tree: eXcellent Monotonic Alignment Search
 
-> Much of this project was delegated to Claude, so it was not written up as a paper.
+> Much of this project was delegated to Claude, and it was not written up as a paper.
 
 Here, we propose X-MAS: register-resident monotonic alignment search (MAS) on GPU via [Mojo/MAX](https://github.com/modular/modular).
 
