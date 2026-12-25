@@ -1,0 +1,64 @@
+[project]
+name = "x-mas"
+version = "0.1.0"
+description = "eXcellent Monotonic Alignment Search"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "jvkceberg", email = "dawnblack05@uos.ac.kr" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "max>=26.7.0",
+    "mojo>=1.2.0",
+    "torch>=2.14.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+source-exclude = ["__mojocache__"]
+
+[dependency-groups]
+dev = [
+    "numpy>=2.0",
+    "pytest>=9.1.1",
+    "ruff>=0.17.6",
+    "ty>=0.0.109",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "W",
+    "I",
+    "N",
+    "UP",
+    "B",
+    "SIM",
+    "C4",
+    "PIE",
+    "RUF",
+    "PERF",
+    "RET",
+    "TCH",
+]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+docstring-code-format = true
+
+[tool.ty.environment]
+python-version = "3.10"
+
+[tool.ty.src]
+include = ["src", "tests"]
