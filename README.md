@@ -1,5 +1,7 @@
 # :christmas_tree: eXcellent Monotonic Alignment Search
 
+> Much of this project was delegated to Claude, so it was not written up as a paper.
+
 Here, we propose X-MAS: register-resident monotonic alignment search (MAS) on GPU via [Mojo/MAX](https://github.com/modular/modular).
 
 [Super-MAS](https://arxiv.org/abs/2409.07704) pointed out that MAS runs on the CPU and spends much of its time moving GPU tensors back and forth. It moved MAS onto the GPU with Triton, parallelized it over the text axis T, and reported a speedup of at least 19x over Cython. Still, Super-MAS leaves some work on the table:
